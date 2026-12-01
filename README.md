@@ -10,6 +10,7 @@ A simple Chrome extension to fix the dark mode on catalog.engine-sim.parts
 
 The extension is now installed and ready to use.
 
+# Notice
 This is an unofficial browser extension and is not
 affiliated with Engine Simulator or Google.
 
